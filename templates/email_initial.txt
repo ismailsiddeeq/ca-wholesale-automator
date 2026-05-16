@@ -1,0 +1,18 @@
+Subject: Quick Question About Your Property at {{ address }}
+
+Hi {{ owner_name }},
+
+I hope this message finds you well. My name is {{ your_name }}, and I'm a local real estate investor here in {{ county }} County.
+
+I came across your property at {{ address }}, {{ city }}, and wanted to reach out to see if you might be open to receiving a fair cash offer.
+
+I buy properties as-is — no repairs, no cleaning, no realtor fees. I can close in as little as 14 days, or on your timeline if you need more time.
+
+If you have any interest in selling, or if you'd just like to know what your property might be worth to an investor, I'd be happy to chat. No pressure and no obligation.
+
+Feel free to reply to this email or give me a call/text at {{ your_phone }}.
+
+Looking forward to connecting,
+{{ your_name }}
+{{ your_company }}
+{{ your_phone }}

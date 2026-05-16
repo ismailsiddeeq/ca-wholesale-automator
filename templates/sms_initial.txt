@@ -1,0 +1,1 @@
+Hi {{ owner_name }}, this is {{ your_name }}, a local investor. I'm interested in making a cash offer on your property at {{ address }}, {{ city }}. No repairs needed, fast close. Interested? Reply or call {{ your_phone }}

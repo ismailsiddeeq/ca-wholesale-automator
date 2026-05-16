@@ -1,0 +1,20 @@
+Subject: Following Up — {{ address }}
+
+Hi {{ owner_name }},
+
+I reached out recently about your property at {{ address }}, {{ city }}, and wanted to follow up in case my earlier message got lost in the shuffle.
+
+I'm still very interested in making you a fair, all-cash offer. Just to recap what I can offer:
+
+- Cash purchase — no financing contingencies
+- Close on your timeline (as fast as 14 days)
+- Buy as-is — no repairs or cleaning needed
+- I cover standard closing costs
+- No realtor commissions
+
+If now isn't the right time, I completely understand. But if your situation changes down the road, please don't hesitate to reach out. I'm always available.
+
+Best,
+{{ your_name }}
+{{ your_phone }}
+{{ your_email }}

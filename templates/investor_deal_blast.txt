@@ -1,0 +1,32 @@
+Subject: New Deal — Contract Assignment in {{ city }}, {{ county }} County, CA
+
+Hey investor,
+
+I have a new contract assignment available. Here are the details:
+
+DEAL SUMMARY:
+  Location: {{ city }}, {{ county }} County, CA
+  Property Type: {{ property_type }}
+  Contract Price: ${{ contract_price }}
+  ARV (After Repair Value): ${{ arv }}
+  Estimated Repairs: ${{ repair_estimate }}
+  Assignment Fee: ${{ assignment_fee }}
+  Total to You: ${{ total_buyer_price }}
+  Potential Profit After Rehab: ${{ buyer_profit }}
+
+PROPERTY DETAILS:
+  {{ bedrooms }} bed / {{ bathrooms }} bath
+  {{ sqft }} sqft
+  Year Built: {{ year_built }}
+
+TIMELINE:
+  Closing needed by: {{ closing_date }}
+  Can close in {{ closing_days }} days
+
+This is a contract assignment — I hold the equitable interest under an assignable purchase agreement. Proof of funds required.
+
+Reply ASAP if you're interested — first qualified buyer gets it.
+
+{{ your_name }}
+{{ your_phone }}
+{{ your_email }}
