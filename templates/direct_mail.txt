@@ -1,0 +1,26 @@
+Dear {{ owner_name }},
+
+My name is {{ your_name }} and I'm a local real estate investor in the {{ county }} County area.
+
+I'm reaching out because I noticed your property at {{ address }}, {{ city }}, and I'm interested in making you a fair, all-cash offer.
+
+Here's what I can offer you:
+
+- A fast closing — as quick as 14 days
+- No repairs needed — I buy properties as-is
+- No realtor commissions or fees — I cover closing costs
+- A hassle-free process — I handle all the paperwork
+
+I understand that every situation is different, and I'm happy to work with your timeline. Whether you're looking to sell quickly or just exploring your options, I'd love to have a brief conversation.
+
+You can reach me at:
+  Phone: {{ your_phone }}
+  Email: {{ your_email }}
+
+I look forward to hearing from you. There's no obligation — just a friendly conversation to see if we can help each other out.
+
+Best regards,
+{{ your_name }}
+{{ your_company }}
+{{ your_phone }}
+{{ your_email }}
