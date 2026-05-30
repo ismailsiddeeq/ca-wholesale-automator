@@ -18,6 +18,7 @@
 8. [What This Repo Automates](#what-this-repo-automates)
 9. [Getting Started](#getting-started)
 10. [Project Structure](#project-structure)
+11. [Additional Guides](#additional-guides)
 
 ---
 
@@ -457,6 +458,8 @@ python -m src.facebook.poster --deal deal_summary.json --groups groups.json
 
 See [GETTING_STARTED.md](docs/GETTING_STARTED.md) for detailed setup instructions.
 See [GAMEPLAN.md](docs/GAMEPLAN.md) for the full automation strategy.
+See [NO_MEETINGS_GUIDE.md](docs/NO_MEETINGS_GUIDE.md) for building your buyer list & sourcing deals without attending any meetings.
+See [REVENUE_TIMELINE.md](REVENUE_TIMELINE.md) for a realistic revenue timeline and readiness overview.
 
 ---
 
@@ -472,10 +475,12 @@ ca-wholesale-automator/
 │   ├── purchase_agreement.md    # Purchase and Sale Agreement template
 │   ├── assignment_contract.md   # Assignment of Contract template
 │   └── disclosure_forms.md      # Required disclosure documents
+├── REVENUE_TIMELINE.md          # Realistic revenue timeline & readiness overview
 ├── docs/
 │   ├── GETTING_STARTED.md       # Detailed setup guide
 │   ├── GAMEPLAN.md              # Full automation game plan
-│   └── LEGAL_CHECKLIST.md       # Pre-deal legal compliance checklist
+│   ├── LEGAL_CHECKLIST.md       # Pre-deal legal compliance checklist
+│   └── NO_MEETINGS_GUIDE.md    # Build buyer list & source deals without meetings
 ├── src/
 │   ├── __init__.py
 │   ├── lead_gen/                # Lead generation module
@@ -512,6 +517,20 @@ ca-wholesale-automator/
     ├── test_outreach.py
     └── test_deal_analyzer.py
 ```
+
+---
+
+---
+
+## Additional Guides
+
+| Guide | Description |
+|-------|-------------|
+| [REVENUE_TIMELINE.md](REVENUE_TIMELINE.md) | Realistic week-by-week timeline for generating revenue, startup costs, and readiness overview |
+| [NO_MEETINGS_GUIDE.md](docs/NO_MEETINGS_GUIDE.md) | Complete guide to building your buyer list and sourcing deals **without attending any meetings** — county records mining, Facebook groups, Craigslist, virtual driving for dollars, and fully remote closings |
+| [GAMEPLAN.md](docs/GAMEPLAN.md) | Full automation strategy with tech stack, drip campaigns, KPIs, and weekly schedule |
+| [GETTING_STARTED.md](docs/GETTING_STARTED.md) | Step-by-step setup: install dependencies, configure APIs, run your first lead scrape |
+| [LEGAL_CHECKLIST.md](docs/LEGAL_CHECKLIST.md) | Pre-deal compliance checklist — use before every transaction |
 
 ---
 
